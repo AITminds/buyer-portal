@@ -1,0 +1,143 @@
+@page {
+  margin: 12mm;
+  size: A4 portrait;
+}
+
+@media print {
+  :root {
+    font-size: 10pt;
+    background: #fff;
+    color: #111;
+  }
+  .wrap {
+    width: 100%;
+  }
+  .topbar,
+  .title-actions,
+  .copy,
+  .parcels,
+  .steps,
+  .filters,
+  .search,
+  .link,
+  .line-chevron,
+  .invoice-actions,
+  .toolbar,
+  .thumb,
+  .positions-footer,
+  .skip,
+  dialog {
+    display: none !important;
+  }
+  .panel {
+    border: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .title-row {
+    margin: 0 0 13pt;
+  }
+  h1 {
+    font-size: 18pt;
+  }
+  .summary {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 12pt;
+    margin-bottom: 8pt;
+  }
+  .progress-panel,
+  .invoice-panel {
+    padding: 0;
+    min-height: 0;
+    background: white;
+  }
+  .progress-info,
+  .invoice-panel p,
+  .progress-info p {
+    font-size: 9pt;
+    margin: 0;
+    max-width: 100%;
+  }
+  .progress-info h2 {
+    font-size: 13pt;
+    margin-bottom: 5pt;
+  }
+  .progress-info > p {
+    max-width: 100%;
+  }
+  .invoice-top h2,
+  .badge {
+    font-size: 8pt;
+  }
+  .amount {
+    font-size: 15pt;
+    margin: 1pt 0;
+  }
+  .item-grid {
+    display: grid;
+    grid-template-columns: 15pt 1fr 39pt 53pt 58pt 68pt;
+    gap: 5pt;
+    min-height: 0;
+    padding: 7pt 0;
+  }
+  .table-labels {
+    font-size: 8pt;
+  }
+  .table-labels span:first-child,
+  .row-id {
+    display: block;
+  }
+  .table-labels span:nth-child(6),
+  .eta {
+    padding: 0;
+  }
+  .line-list li {
+    break-inside: avoid;
+  }
+  .line-row,
+  .product-title strong,
+  .line-row .count {
+    font-size: 9pt;
+  }
+  .product-title small,
+  .eta,
+  .eta small,
+  .row-id {
+    font-size: 8pt;
+  }
+  .line-product,
+  .line-row .count,
+  .line-row .eta {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    padding: 0;
+  }
+  .line-row .line-total,
+  .line-row .unit-price {
+    display: block !important;
+    font-size: 9pt;
+  }
+  .unit-price:before,
+  .line-total:before,
+  .line-row .eta:after {
+    display: none;
+  }
+  .eta small {
+    display: block;
+    margin: 0;
+  }
+  .product-title small {
+    margin-top: 2pt;
+  }
+  .print-data {
+    display: block;
+    font-size: 9pt;
+    margin-top: 12pt;
+    border-top: 1px solid var(--rule);
+    padding-top: 6pt;
+  }
+  footer {
+    font-size: 8pt;
+    padding-top: 12pt;
+  }
+}
